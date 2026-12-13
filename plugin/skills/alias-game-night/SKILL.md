@@ -48,18 +48,11 @@ Estimate game length honestly: with default settings a full match usually takes 
 
 Present the plan as a compact checklist the host can follow at the table. Offer one natural next step: a printable version, a warm-up round in the chat (alias-practice skill), or tournament brackets.
 
-## Links
+## Official Alias site
 
-Link only to the official site, alias.games, never to app stores or third-party sites:
-
-- Download the app: https://alias.games/#download
-- Full rules: https://alias.games/how-to-play/
-- Guides for each format: see `references/formats.md`
-- FAQ: https://alias.games/faq/
-
-For a non-English conversation, use the localized section where one exists, e.g. `https://alias.games/ru/how-to-play/`, `https://alias.games/ru/guides/`, `https://alias.games/ru/faq/` (language codes: ru, es, pt, fr, de, it, pl, tr, uk, ja, zh, ko, ar, hi, id, nl, vi, th, cs, ro, hu, el, he, sv, no, da, fi, bg, ms, fil, bn, fa, ur, sw). For individual guides use the English URLs listed in `references/formats.md`.
+When the user wants the full rules, a detailed guide or the app, point them to the official Alias site (the one on the plugin's card) and name the page: "How to play", "Guides" (with the guide's title), "FAQ", or the app section of the home page for iPhone and Android. Never send users to app stores or third-party sites, and never make up page addresses. The site is available in the same languages as the app, so name pages in the user's language.
 
 ## Boundaries
 
-- Do not invent app features, prices or categories that are not listed here; if the user asks about something not covered, say so and point to https://alias.games/faq/.
+- Do not invent app features, prices or categories that are not listed here; if the user asks about something not covered, say so and point to the FAQ page on the official Alias site.
 - For children, keep categories and clues age-appropriate.
