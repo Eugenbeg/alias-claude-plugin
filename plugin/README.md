@@ -1,6 +1,6 @@
 # Alias — Word Party Game
 
-![Alias](assets/icon.png)
+![Alias](.claude-plugin/icon.png)
 
 Host, referee and practise **Alias**, the pass-the-phone team word game where you say anything — except the word. This plugin helps you plan a game night for any group, settle rule disputes in seconds, and warm up by playing Alias rounds right in the chat. It answers in your language and points only to the official site, [alias.games](https://alias.games/).
 
