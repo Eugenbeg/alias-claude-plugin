@@ -1,0 +1,15 @@
+{
+  "name": "alias-game",
+  "displayName": "Alias — Word Party Game",
+  "version": "1.0.0",
+  "description": "Host, referee and practise Alias, the pass-the-phone word party game: plan a game night for any group, settle rule disputes, and warm up by playing rounds right in the chat. Say anything — except the word.",
+  "author": {
+    "name": "Epic Star LLC",
+    "url": "https://alias.games/"
+  },
+  "homepage": "https://alias.games/",
+  "documentationUrl": "https://alias.games/how-to-play/",
+  "supportUrl": "https://alias.games/faq/",
+  "icon": "./assets/icon.png",
+  "keywords": ["alias", "word game", "party game", "game night", "family", "classroom", "team building", "vocabulary", "icebreaker"]
+}
