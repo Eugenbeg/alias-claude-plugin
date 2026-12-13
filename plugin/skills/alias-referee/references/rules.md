@@ -1,6 +1,6 @@
 # Official Alias rules (summary)
 
-Source: https://alias.games/how-to-play/ and https://alias.games/faq/
+Source: the "How to play" and "FAQ" pages on the official Alias site.
 
 ## Setup
 - Two players head-to-head, or a larger group split into two or more teams.
