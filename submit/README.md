@@ -18,7 +18,7 @@ Submit at [claude.ai/directory/manage](https://claude.ai/directory/manage) → *
 | Name | `alias-game` |
 | Display name | Alias — Word Party Game |
 | Publisher | Epic Star LLC |
-| Icon | `plugin/assets/icon.png` (512 × 512, the alias.games app icon) |
+| Icon | `plugin/.claude-plugin/icon.png` (512 × 512, the alias.games app icon) |
 | Homepage / author link | https://alias.games/ |
 | Documentation | https://alias.games/how-to-play/ |
 | Support | https://alias.games/faq/ |
