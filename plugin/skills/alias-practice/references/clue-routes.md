@@ -1,6 +1,6 @@
 # Clue routes and recovery
 
-Based on https://alias.games/guides/word-game-clue-tips/
+Based on the official guide "Word Game Clue Tips".
 
 ## Start with the frame
 Name the kind of thing first: a person, place, object, action, feeling or idea. It narrows the field instantly.
