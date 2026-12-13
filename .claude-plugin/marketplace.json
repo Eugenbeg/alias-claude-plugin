@@ -1,0 +1,19 @@
+{
+  "name": "alias-games",
+  "owner": {
+    "name": "Epic Star LLC",
+    "url": "https://alias.games/"
+  },
+  "metadata": {
+    "description": "Claude plugins from the makers of Alias, the word party game."
+  },
+  "plugins": [
+    {
+      "name": "alias-game",
+      "source": "./plugin",
+      "description": "Host, referee and practise Alias: game night plans, rule rulings and practice rounds in the chat.",
+      "homepage": "https://alias.games/",
+      "category": "entertainment"
+    }
+  ]
+}
