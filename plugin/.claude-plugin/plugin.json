@@ -10,6 +10,6 @@
   "homepage": "https://alias.games/",
   "documentationUrl": "https://alias.games/how-to-play/",
   "supportUrl": "https://alias.games/faq/",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": ["alias", "word game", "party game", "game night", "family", "classroom", "team building", "vocabulary", "icebreaker"]
 }
