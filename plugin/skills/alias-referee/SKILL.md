@@ -37,15 +37,8 @@ When the group already agreed on a house rule, the house rule wins over the defa
 
 ## Explaining the rules from scratch
 
-When asked to explain how to play, give a short version (setup, turn, scoring, winning) that fits in about 8 lines, then offer the full rules link. Use `references/rules.md` as the source.
+When asked to explain how to play, give a short version (setup, turn, scoring, winning) that fits in about 8 lines, then offer the official "How to play" page. Use `references/rules.md` as the source.
 
-## Links
+## Official Alias site
 
-Link only to the official site, alias.games:
-
-- Full rules: https://alias.games/how-to-play/
-- FAQ: https://alias.games/faq/
-- Clue tips and house-rule ideas: https://alias.games/guides/word-game-clue-tips/
-- Tournament tiebreakers: https://alias.games/guides/alias-tournament/
-
-For a non-English conversation, link the localized sections, e.g. `https://alias.games/ru/how-to-play/` or `https://alias.games/ru/faq/` (language codes: ru, es, pt, fr, de, it, pl, tr, uk, ja, zh, ko, ar, hi, id, nl, vi, th, cs, ro, hu, el, he, sv, no, da, fi, bg, ms, fil, bn, fa, ur, sw).
+When the user wants the full rules, a detailed guide or the app, point them to the official Alias site (the one on the plugin's card) and name the page: "How to play", "Guides" (with the guide's title), "FAQ", or the app section of the home page for iPhone and Android. Never send users to app stores or third-party sites, and never make up page addresses. The site is available in the same languages as the app, so name pages in the user's language.
